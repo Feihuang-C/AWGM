@@ -110,9 +110,9 @@ stloc=stinfo.stloc;
 for ist =1:length(saclist)
     sacfilename = [datapath,saclist(ist).name];
     sac = readsac(sacfilename);
-    sac.STEL=round(sac.STEL+(rand(1)-0.5)*20);
-    sac.STLA=round(sac.STLA*20+(rand(1)-0.5))/20;
-    sac.STLO=round(sac.STLO*20+(rand(1)-0.5))/20;
+    sac.STEL=sac.STEL;
+    sac.STLA=sac.STLA;
+    sac.STLO=sac.STLO;
     if ~isempty(sac)
         % initial the event information by the first sac file
         st(ist).stn = sac.KSTNM;
