@@ -29,5 +29,5 @@ zx1=xyF(dsx1,dsy);
 zx2=xyF(dsx2,dsy);
 zy1=xyF(dsx,dsy1);
 zy2=xyF(dsx,dsy2);
-dvdx=(zx1+zx2-2*(value))/(2*111.1949*dr);
-dvdy=(zy1+zy2-2*(value))/(2*111.1949*dr);
+dvdx=(zx2-zx1)/(2*111.1949*dr);
+dvdy=(zy2-zy1)/(2*111.1949*dr);
