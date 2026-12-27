@@ -253,7 +253,7 @@ for i=1:length(sts)
     int2(int2<1)=[];
     int2(int2>length(wv.ei(i,:)))=[];
     SNRs(i)= max(wv.ei(i,int2))/mean([wv.ei(i,int2(end)+1:length(wv.ei(i,:))),wv.ei(i,1:int2(1))]);
-    SNRs2(i)= 10*log10(mean(wv.ei(i,int2))/(mean([wv.ei(i,int2(end)+1:length(wv.ei(i,:))),wv.ei(i,1:int2(1))].^(1/10)))^10);
+    %SNRs2(i)= 10*log10(mean(wv.ei(i,int2))/(mean([wv.ei(i,int2(end)+1:length(wv.ei(i,:))),wv.ei(i,1:int2(1))].^(1/10)))^10);
 end
 vgd=vg;
 
@@ -272,7 +272,6 @@ wv.goodsta=zeros(1,length(vg));
 evstdist=[sts.dis];
 
 gd1 = SNRs>=par.SNR & ...
-    SNRs2>=par.SNR & ...
     abs(vg-wv.mvg)<=par.dvg & ...
     vg>par.vgmin & ...
     vg<par.vgmax & ...
